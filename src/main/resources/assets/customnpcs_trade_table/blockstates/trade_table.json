@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "customnpcs_trade_table:block/trade_table",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "customnpcs_trade_table:block/trade_table"
+    },
+    "facing=south": {
+      "model": "customnpcs_trade_table:block/trade_table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "customnpcs_trade_table:block/trade_table",
+      "y": 270
+    }
+  }
+}

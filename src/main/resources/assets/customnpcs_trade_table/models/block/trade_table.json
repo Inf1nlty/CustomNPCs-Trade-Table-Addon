@@ -1,0 +1,10 @@
+{
+    "parent": "minecraft:block/lectern",
+    "textures": {
+        "bottom": "minecraft:block/oak_planks",
+        "base": "customnpcs_trade_table:block/trade_desk_base",
+        "front": "customnpcs_trade_table:block/trade_desk_front",
+        "sides": "customnpcs_trade_table:block/trade_desk_sides",
+        "top": "customnpcs_trade_table:block/trade_desk_top"
+    }
+}
